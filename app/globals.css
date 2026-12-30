@@ -3328,3 +3328,708 @@ body { font-size:16px; }
     grid-template-columns: 1fr;
   }
 }
+/* Tea Tips archive image sizing */
+.tips-listing .editorial-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 48px;
+}
+
+.tips-listing .editorial-list-card {
+  width: min(100%, 850px);
+  margin: 0 auto;
+}
+
+.tips-listing .editorial-list-card > img {
+  display: block;
+  width: 100%;
+  height: 285px;
+  object-fit: cover;
+}
+
+.tips-listing .editorial-list-card {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* Product gallery arrows */
+.product-gallery-arrow {
+  width: auto;
+  height: auto;
+  padding: 8px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #333;
+  font-size: 46px;
+  font-weight: 300;
+  line-height: 1;
+  box-shadow: none;
+}
+
+.product-gallery-arrow:hover {
+  background: transparent;
+  color: #888;
+}
+
+/* Local account page */
+.account-page {
+  min-height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 75px 20px 100px;
+}
+
+.account-panel {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+.account-logo img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
+
+.account-panel h1 {
+  font-size: 34px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.account-panel > p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.account-panel form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.account-panel form label {
+  font-size: 14px;
+}
+
+.account-panel form input {
+  width: 100%;
+  min-height: 52px;
+  border: 1px solid #ccc;
+  padding: 12px;
+  font: inherit;
+  margin-bottom: 10px;
+}
+
+.account-panel form button {
+  min-height: 54px;
+  margin-top: 12px;
+  background: #222;
+  color: white;
+  border: 1px solid #222;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: 1px;
+}
+
+.account-panel form button:hover {
+  background: white;
+  color: #222;
+}
+
+.account-switch {
+  display: block;
+  margin: 25px auto 15px;
+  padding: 5px;
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+  font: inherit;
+}
+
+.account-back {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.account-message {
+  padding: 12px;
+  background: #f5f5f5;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.checkout-section-title,
+.checkout-summary-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.checkout-section-icon {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+}
+
+.checkout-muted {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkout-payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkout-payment-brands {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.payment-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 37px;
+  height: 23px;
+  padding: 2px 4px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  background: white;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.payment-visa {
+  color: #143b8f;
+  font-style: italic;
+}
+
+.payment-amex {
+  color: #17659a;
+  font-size: 9px;
+}
+
+.payment-paypal {
+  color: #164a91;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.payment-cod {
+  color: #555;
+  font-size: 9px;
+}
+
+.payment-mastercard {
+  position: relative;
+  flex-direction: row;
+  min-width: 38px;
+}
+
+.payment-mastercard i {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #d52d35;
+}
+
+.payment-mastercard i + i {
+  margin-left: -5px;
+  background: #e6a02a;
+  opacity: .9;
+}
+
+.checkout-product {
+  align-items: flex-start;
+}
+
+.checkout-product-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.checkout-product-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.checkout-product-heading a {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.checkout-product-heading strong {
+  white-space: nowrap;
+}
+
+.checkout-product-discount-breakdown {
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.checkout-line-discount {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 5px 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.checkout-line-discount strong {
+  color: #333;
+}
+
+.checkout-line-final {
+  padding-top: 7px;
+  border-top: 1px solid #eee;
+}
+
+.checkout-save-note {
+  font-size: 12px;
+  color: #777;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .tips-listing .editorial-list-card > img {
+    height: 210px;
+  }
+
+  .checkout-product-heading {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+
+/* ===== Checkout section icons and payment marks ===== */
+.checkout-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 17px;
+}
+
+.checkout-section-heading h2 {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.checkout-section-heading svg {
+  width: 23px;
+  height: 23px;
+  flex: 0 0 23px;
+  fill: none;
+  stroke: #333;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.checkout-contact-heading {
+  margin-bottom: 8px;
+}
+
+.checkout-contact-heading .checkout-section-heading {
+  margin-bottom: 10px;
+}
+
+.checkout-payment-brands {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 14px 0;
+}
+
+.checkout-payment-brands > span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 27px;
+  min-width: 42px;
+  padding: 3px 6px;
+  border: 1px solid #d8d8d8;
+  border-radius: 4px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.checkout-payment-brands .brand-visa {
+  color: #1a1f71;
+  font-style: italic;
+  font-size: 14px;
+}
+
+.checkout-payment-brands .brand-amex {
+  color: #176da5;
+  font-size: 11px;
+}
+
+.checkout-payment-brands .brand-paypal {
+  color: #174a8b;
+  font-style: italic;
+  font-size: 13px;
+}
+
+.brand-mastercard {
+  position: relative;
+  width: 44px;
+}
+
+.brand-mastercard i {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #e5222a;
+}
+
+.brand-mastercard i + i {
+  margin-left: -6px;
+  background: #f2a12b;
+  opacity: .95;
+}
+
+.checkout-payment-note {
+  padding: 14px;
+  margin: 0;
+  border: 1px solid #ddd;
+  background: #fafafa;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Wholesale discount displayed under its eligible product */
+.checkout-product {
+  grid-template-columns: 65px minmax(0, 1fr);
+  align-items: start;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.checkout-product-details {
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.checkout-product-details > p {
+  margin: 0 0 8px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.checkout-product-details > strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.checkout-line-discount {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 7px 0;
+  color: #47734e;
+  font-size: 12px;
+}
+
+.checkout-line-discount span:first-child {
+  display: inline-block;
+  padding: 4px 7px;
+  border: 1px solid #d7e5d8;
+  border-radius: 3px;
+  background: #f5faf5;
+  letter-spacing: .2px;
+}
+
+.checkout-line-prices {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.checkout-line-prices del {
+  color: #888;
+  font-size: 13px;
+}
+
+.checkout-line-prices strong {
+  color: #333;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.checkout-payment-options {
+  margin-top: 12px;
+}
+
+.checkout-contact-heading .checkout-signin-link {
+  align-self: center;
+}
+
+/* Local customer account page */
+.account-page {
+  min-height: 70vh;
+  padding: 35px 20px 90px;
+  background: #fff;
+}
+
+.account-logo {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 38px;
+}
+
+.account-logo img {
+  display: block;
+  width: 180px;
+  height: auto;
+}
+
+.account-panel {
+  width: min(100%, 480px);
+  margin: 0 auto;
+}
+
+.account-panel h1 {
+  margin: 0 0 10px;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.account-panel > p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.account-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 28px;
+}
+
+.account-panel form label {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.account-panel form input {
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 15px;
+  border: 1px solid #bbb;
+  border-radius: 3px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.account-name-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.account-panel form > button {
+  min-height: 53px;
+  margin-top: 12px;
+  border: 1px solid #222;
+  background: #222;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.account-panel form > button:hover {
+  background: #fff;
+  color: #222;
+}
+
+.account-switch {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 25px;
+  font-size: 13px;
+}
+
+.account-switch button,
+.account-back-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #333;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.account-message {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  background: #f8f8f8;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.account-back-link {
+  display: block;
+  width: fit-content;
+  margin: 28px auto 0;
+  font-size: 13px;
+}
+
+/* Legal disclosure paired label / detail table */
+.legal-intro {
+  max-width: 1000px;
+  margin: 0 0 28px;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.legal-disclosure-table {
+  width: 100%;
+  max-width: 1100px;
+  border-collapse: collapse;
+  border-top: 1px solid #d7d7d7;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.legal-disclosure-table th,
+.legal-disclosure-table td {
+  padding: 21px 24px;
+  border-bottom: 1px solid #d7d7d7;
+  text-align: left;
+  vertical-align: top;
+}
+
+.legal-disclosure-table th {
+  width: 28%;
+  background: #f7f7f7;
+  font-weight: 500;
+}
+
+.legal-disclosure-table td {
+  color: #555;
+}
+
+.legal-disclosure-table a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Tea Tips archive: restore the taller horizontal image cards */
+.tips-listing .editorial-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+
+.tips-listing .editorial-list-card {
+  width: min(100%, 850px);
+  overflow: hidden;
+  box-shadow: 0 3px 16px rgba(0, 0, 0, .07);
+}
+
+.tips-listing .editorial-list-card > img {
+  display: block;
+  width: 100%;
+  height: 285px;
+  min-height: 0;
+  aspect-ratio: auto;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.tips-listing .editorial-list-copy {
+  padding: 27px 34px 32px;
+}
+
+/* Product gallery arrows: no white circular background */
+.product-gallery-arrow {
+  width: auto;
+  height: auto;
+  padding: 5px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #333;
+  font-size: 46px;
+  font-weight: 300;
+  line-height: 1;
+  text-shadow: 0 1px 5px rgba(255, 255, 255, .7);
+}
+
+.product-gallery-arrow:hover {
+  background: transparent;
+  color: #888;
+}
+
+@media (max-width: 600px) {
+  .account-name-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-disclosure-table th,
+  .legal-disclosure-table td {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+  }
+
+  .legal-disclosure-table th {
+    padding-bottom: 5px;
+    border-bottom: 0;
+  }
+
+  .legal-disclosure-table td {
+    padding-top: 5px;
+  }
+
+  .tips-listing .editorial-list-card > img {
+    height: 210px;
+  }
+
+  .tips-listing .editorial-list-copy {
+    padding: 22px 20px 25px;
+  }
+}
+/* Match the News archive card shadow to Tea Tips */
+.news-listing .editorial-list-card {
+  box-shadow: 0 3px 16px rgba(0, 0, 0, .07);
+}
+
